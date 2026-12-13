@@ -18,6 +18,8 @@
 //!
 //!   cargo test --no-default-features --features "silver,gb" --test fallback_invariant -- --nocapture
 
+#![cfg(feature = "silver")]
+
 use misaki_rs::{fallback::FallbackError, Fallback, G2P, Language};
 use serde::Deserialize;
 use std::sync::{Arc, Mutex};
